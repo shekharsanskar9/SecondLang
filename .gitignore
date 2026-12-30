@@ -1,0 +1,16 @@
+# secrets
+.env
+
+# local history database (your messages)
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# editors and OS
+.vscode/
+.idea/
+.DS_Store
