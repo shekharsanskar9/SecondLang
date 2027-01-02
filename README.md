@@ -131,7 +131,6 @@ secondlang/
 │   └── __main__.py    # `python -m app` starts the server
 ├── static/            # web interface (index.html, style.css, app.js)
 ├── tests/             # pytest tests
-├── docs/              # screenshots / demo GIF
 ├── requirements.txt
 └── .env.example
 ```
@@ -226,7 +225,8 @@ Nothing else needs to change.
 **Next**
 - [ ] Validate model JSON with Pydantic and retry once if it's malformed
 - [ ] Evaluation set of real phrases to compare engines and catch prompt regressions
-- [ ] Docker + GitHub Actions CI
+- [x] GitHub Actions CI (tests on Python 3.10 and 3.13)
+- [ ] Docker
 - [ ] Deploy a public demo
 
 **Learning features**
